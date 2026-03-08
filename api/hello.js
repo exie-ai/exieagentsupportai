@@ -1,1 +1,1 @@
-Hello World.
+export default (req, res) => { res.json({ message: 'Hello World' }) }
